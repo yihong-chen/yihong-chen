@@ -16,8 +16,6 @@ With this vision in mind, my recent focus is on AI reasoning, memory and continu
 
 :boom: Jul 2025, [My PhD thesis is out!](https://yihong-chen.github.io/thesis/) Knowledge engines need not just structure, but also destructuring — for plasticity, flow, and adaptability.
 
-💥 Mar 2025, We have a new tool for interpreting transformers, check out [jet expansion](https://yihong-chen.github.io/jet_expand/).
-
 💥 Mar 2024, Quanta Magazine covers our research on [active forgetting](https://yihong-chen.github.io/active-forgetting/). Check out the article [here](https://www.quantamagazine.org/how-selective-forgetting-can-help-ai-learn-better-20240228/).
 
 💥 Dec 2023, I will present our forgetting paper at NeurIPS 2023. Check out the poster [here](https://pbs.twimg.com/media/GBQ6AGBWAAA6sn4?format=jpg&name=4096x4096)!
