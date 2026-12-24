@@ -18,11 +18,7 @@ With this vision in mind, my recent focus is on AI reasoning, memory and continu
 
 💥 Mar 2024, Quanta Magazine covers our research on [active forgetting](https://yihong-chen.github.io/active-forgetting/). Check out the article [here](https://www.quantamagazine.org/how-selective-forgetting-can-help-ai-learn-better-20240228/).
 
-💥 Dec 2023, I will present our forgetting paper at NeurIPS 2023. Check out the poster [here](https://pbs.twimg.com/media/GBQ6AGBWAAA6sn4?format=jpg&name=4096x4096)!
-
-:boom: Sep 2023, I presented our latest work on forgetting at [IST-Unbabel seminar](https://ist-unbabel-seminars.github.io/).
-
-:boom: Jul 2023, I presented our latest work on forgetting in language modeling at ELLIS Unconference 2023. The slides are available [here](https://docs.google.com/presentation/d/16JMv3_P9w0kX7NXkvN73236atOjwWXWiLp1anKOubxo/edit?usp=sharing). Feel free to leave your comments.
+:boom: Jul–Dec 2023, I presented our work on forgetting in language modeling at ELLIS Unconference 2023 ([slides](https://docs.google.com/presentation/d/16JMv3_P9w0kX7NXkvN73236atOjwWXWiLp1anKOubxo/edit?usp=sharing)), the [IST-Unbabel seminar](https://ist-unbabel-seminars.github.io/) and NeurIPS 2023 ([poster](https://pbs.twimg.com/media/GBQ6AGBWAAA6sn4?format=jpg&name=4096x4096)).
 
 :boom: Jul 2023, discover the power of forgetting in language modeling! Our latest work, [*Improving Language Plasticity via Pretraining with Active Forgetting*](https://arxiv.org/abs/2307.01163), shows how pretraining a language model with active forgetting can help it quickly learn **new** languages. You'll be amazed by the model plasticity imbued via pretraining with forgetting. Check it out :)
 
