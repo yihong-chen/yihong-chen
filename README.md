@@ -18,9 +18,7 @@ With this vision in mind, my recent focus is on AI reasoning, memory and continu
 
 💥 Mar 2024, Quanta Magazine covers our research on [active forgetting](https://yihong-chen.github.io/active-forgetting/). Check out the article [here](https://www.quantamagazine.org/how-selective-forgetting-can-help-ai-learn-better-20240228/).
 
-:boom: Jul–Dec 2023, I presented our work on forgetting in language modeling at ELLIS Unconference 2023 ([slides](https://docs.google.com/presentation/d/16JMv3_P9w0kX7NXkvN73236atOjwWXWiLp1anKOubxo/edit?usp=sharing)), the [IST-Unbabel seminar](https://ist-unbabel-seminars.github.io/) and NeurIPS 2023 ([poster](https://pbs.twimg.com/media/GBQ6AGBWAAA6sn4?format=jpg&name=4096x4096)).
-
-:boom: Jul 2023, discover the power of forgetting in language modeling! Our latest work, [*Improving Language Plasticity via Pretraining with Active Forgetting*](https://arxiv.org/abs/2307.01163), shows how pretraining a language model with active forgetting can help it quickly learn **new** languages. You'll be amazed by the model plasticity imbued via pretraining with forgetting. Check it out :)
+:boom: Jul–Dec 2023, Our paper [*Improving Language Plasticity via Pretraining with Active Forgetting*](https://arxiv.org/abs/2307.01163) shows how pretraining a language model with active forgetting can help it quickly learn **new** languages. I presented it at ELLIS Unconference 2023 ([slides](https://docs.google.com/presentation/d/16JMv3_P9w0kX7NXkvN73236atOjwWXWiLp1anKOubxo/edit?usp=sharing)), the [IST-Unbabel seminar](https://ist-unbabel-seminars.github.io/) and NeurIPS 2023 ([poster](https://pbs.twimg.com/media/GBQ6AGBWAAA6sn4?format=jpg&name=4096x4096)).
 
 :boom: Nov 2022, our paper, *[REFACTOR GNNS: Revisiting Factorisation-based Models from a Message-Passing Perspective](https://arxiv.org/pdf/2207.09980.pdf)*, will appear in NeurIPS 2022! If you're interested in understanding why FMs can be some special GNNs and make them usable on **new** graphs, check it out!
 
